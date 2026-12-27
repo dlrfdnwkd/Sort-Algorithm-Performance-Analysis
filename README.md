@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.svg">
+  <img src="docs/images/banner-light.svg" alt="정렬 속도 비교. 다섯 가지 정렬의 걸린 시간 재기. Java" width="100%">
+</picture>
+
 # 정렬 알고리즘 속도 비교
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
